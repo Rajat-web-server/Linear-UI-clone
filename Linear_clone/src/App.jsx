@@ -1,12 +1,12 @@
-import { BG } from "./components/bg"; 
+import { BG } from "./components/bg";
 import "./App.css";
 
 function App() {
- 
-
-  return <>
-    <BG/>
-  </>;
+  return (
+    <>
+      <BG />
+    </>
+  );
 }
 
 export default App;
